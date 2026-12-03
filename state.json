@@ -150,5 +150,13 @@
   "release": "Q3, 2027",
   "status": "SOLD_OUT",
   "store": "eFantasy"
+ },
+ "https://www.efantasy.gr/en/products/dragon-ball-super/444964-one-piece-card-game-dp-13-double-pack": {
+  "code": "DP-13",
+  "name": "One Piece Card Game - DP-13 Double Pack",
+  "price": "19,99€",
+  "release": "",
+  "status": "SOLD_OUT",
+  "store": "eFantasy"
  }
 }
