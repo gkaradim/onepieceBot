@@ -86,5 +86,69 @@
   "release": "",
   "status": "IN_STOCK",
   "store": "CardsHive"
+ },
+ "https://www.efantasy.gr/en/products/dragon-ball-super/312123-one-piece-card-game-uta-premium-card-collection": {
+  "code": null,
+  "name": "One Piece Card Game - Uta Premium Card Collection",
+  "price": "59,99€",
+  "release": "",
+  "status": "IN_STOCK",
+  "store": "eFantasy"
+ },
+ "https://www.efantasy.gr/en/products/dragon-ball-super/413883-one-piece-card-game-premium-card-collection-live-action-edition-vol-2-straw-hat-crew": {
+  "code": null,
+  "name": "One Piece Card Game - Premium Card Collection Live Action Edition vol.2 Straw Hat Crew",
+  "price": "44,99€",
+  "release": "",
+  "status": "IN_STOCK",
+  "store": "eFantasy"
+ },
+ "https://www.efantasy.gr/en/products/dragon-ball-super/413889-one-piece-card-game-premium-card-collection-live-action-edition-vol-2-baroque-works": {
+  "code": null,
+  "name": "One Piece Card Game - Premium Card Collection Live Action Edition vol.2 Baroque Works",
+  "price": "34,99€",
+  "release": "",
+  "status": "IN_STOCK",
+  "store": "eFantasy"
+ },
+ "https://www.efantasy.gr/en/products/dragon-ball-super/425392-one-piece-card-game-op-19-booster-box-24-packs": {
+  "code": "OP-19",
+  "name": "One Piece Card Game - OP-19 Booster Box (24 packs)",
+  "price": "143,99€",
+  "release": "Q1, 2027",
+  "status": "PREORDER_OPEN",
+  "store": "eFantasy"
+ },
+ "https://www.efantasy.gr/en/products/dragon-ball-super/425395-one-piece-card-game-op-20-booster-box-24-packs": {
+  "code": "OP-20",
+  "name": "One Piece Card Game - OP-20 Booster Box (24 packs)",
+  "price": "143,99€",
+  "release": "Q2, 2027",
+  "status": "PREORDER_OPEN",
+  "store": "eFantasy"
+ },
+ "https://www.efantasy.gr/en/products/dragon-ball-super/430748-one-piece-card-game-peb-01-premium-extra-booster-booster-box-12-packs": {
+  "code": "PEB-01",
+  "name": "One Piece Card Game - PEB-01 Premium Extra Booster Booster Box (12 packs)",
+  "price": "179,99€",
+  "release": "Q3, 2027",
+  "status": "PREORDER_OPEN",
+  "store": "eFantasy"
+ },
+ "https://www.efantasy.gr/en/products/dragon-ball-super/432530-one-piece-card-game-op-21-booster-box-24-packs": {
+  "code": "OP-21",
+  "name": "One Piece Card Game - OP-21 Booster Box (24 packs)",
+  "price": "167,99€",
+  "release": "Q3, 2027",
+  "status": "PREORDER_OPEN",
+  "store": "eFantasy"
+ },
+ "https://www.efantasy.gr/en/products/dragon-ball-super/435924-one-piece-card-game-english-4th-anniversary-set": {
+  "code": null,
+  "name": "One Piece Card Game - English 4th Anniversary Set",
+  "price": "219,99€",
+  "release": "Q3, 2027",
+  "status": "PREORDER_OPEN",
+  "store": "eFantasy"
  }
 }
